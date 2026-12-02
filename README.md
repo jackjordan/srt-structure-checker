@@ -4,6 +4,8 @@ A small, browser-only checker for existing SubRip (`.srt`) files. [Open the publ
 
 The page does not send subtitle text to a server or store it in browser storage. The downloadable issue report contains locations and flags, not subtitle dialogue. Check the [existing service page](https://mandarin-srt-timing-desk-2026.transparenttoffee32.chatgpt.site/) to request a scoped review against your own short video. Do not email confidential media before agreeing on a secure transfer.
 
+Chinese service and trial scope: [中文说明](https://jackjordan.github.io/srt-structure-checker/zh.html). The trial price is an inquiry reference, subject to an agreed scope; the checker itself remains free.
+
 ## Local test
 
 ```sh
