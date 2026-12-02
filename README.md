@@ -1,0 +1,13 @@
+# SRT structure checker
+
+A small, browser-only checker for existing SubRip (`.srt`) files. Open `index.html` locally or use the public GitHub Pages site after deployment. No account or upload is required. The tool flags numbering and timestamp problems, overlaps, empty cues, gaps over five seconds, and a simple Chinese reading-speed heuristic. Review flags are not proof that the media is wrong.
+
+The page does not send subtitle text to a server or store it in browser storage. The downloadable issue report contains locations and flags, not subtitle dialogue. Check the [existing service page](https://mandarin-srt-timing-desk-2026.transparenttoffee32.chatgpt.site/) to request a scoped review against your own short video. Do not email confidential media before agreeing on a secure transfer.
+
+## Local test
+
+```sh
+node --test checker.test.cjs
+```
+
+The checker does not transcribe, translate, listen to audio, or guarantee delivery compliance. The source is published for inspection; no license granting reuse or redistribution is included.
