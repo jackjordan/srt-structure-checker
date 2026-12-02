@@ -6,6 +6,10 @@ The page does not send subtitle text to a server or store it in browser storage.
 
 Chinese service and trial scope: [中文说明](https://jackjordan.github.io/srt-structure-checker/zh.html). The trial price is an inquiry reference, subject to an agreed scope; the checker itself remains free.
 
+## Original sample
+
+The [fictional game dialogue sample](samples/game-localization/) includes an English source SRT and a Simplified Chinese target SRT. Both are original demonstration text. Their timestamps have no source audio or video, so this sample does not show audio synchronization, a real game localization project, or paid client work.
+
 ## Local test
 
 ```sh
